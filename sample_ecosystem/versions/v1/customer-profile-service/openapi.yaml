@@ -1,0 +1,28 @@
+openapi: 3.0.3
+info: {title: Customer Profile API, version: 1.0.0}
+paths:
+  /customers/{id}:
+    get:
+      responses:
+        '200':
+          description: Customer
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [customerId, name, tier]
+                properties:
+                  customerId: {type: string}
+                  name: {type: string}
+                  tier: {type: string, enum: [FREE, SILVER, GOLD]}
+                  legacyCode: {type: string}
+  /customers/search:
+    post:
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties: {query: {type: string}}
+      responses: {'200': {description: Results}}
+

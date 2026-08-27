@@ -1,0 +1,1 @@
+{"depends_on":[{"service":"identity-service","contracts":["/identities/{id}"]}]}

@@ -1,0 +1,1 @@
+{"depends_on":[{"service":"customer-profile-service","contracts":["/customers/{id}: customerId tier"]},{"service":"analytics-service","contracts":["customer_events"]}]}

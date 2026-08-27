@@ -1,0 +1,70 @@
+{
+  "benchmark_design": {
+    "total_cases": 50,
+    "standard": 30,
+    "ambiguous": 10,
+    "adversarial": 10,
+    "labels_isolated_from_runtime": true
+  },
+  "normalized_case_classification": {
+    "train": {
+      "cases": 26,
+      "accuracy": 0.9615,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "dev": {
+      "cases": 11,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "test": {
+      "cases": 11,
+      "accuracy": 0.8182,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571
+    }
+  },
+  "repository_change_detection_coverage": 1.0,
+  "repository_breaking_classification": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "impacted_service_detection": {
+    "precision": 0.8,
+    "recall": 0.6522,
+    "f1": 0.7186
+  },
+  "retrieval": {
+    "before_hit_at_5": 0.35,
+    "hit_at_1": 0.8,
+    "hit_at_3": 0.8,
+    "hit_at_5": 1.0,
+    "mrr": 0.85,
+    "total_indexed_documents": 35,
+    "total_chunks": 36,
+    "average_chunk_size": 204.0,
+    "embedding_model": "none (offline lexical hybrid)",
+    "similarity_strategy": "weighted TF-IDF + exact metadata/phrase boosts",
+    "query_generation_strategy": "service + downstream service + endpoint + field + change type"
+  },
+  "agent_tools": {
+    "tool_call_success_rate": 1.0,
+    "invalid_tool_calls": 0,
+    "average_tools_per_analysis": 9
+  },
+  "latency": {
+    "label": "Deterministic/local pipeline latency; no external LLM inference",
+    "deterministic_diff_ms": 6.97,
+    "dependency_analysis_ms": 4.78,
+    "retrieval_ms": 10.04,
+    "llm_ms": 0.0,
+    "median_full_agent_investigation_ms": 44.33
+  },
+  "changes_detected": 20
+}

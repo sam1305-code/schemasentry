@@ -1,0 +1,18 @@
+openapi: 3.0.3
+info: {title: Payment API, version: 2.0.0}
+paths:
+  /payments/{id}:
+    get:
+      responses:
+        '200':
+          description: Payment
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [id, status, currency]
+                properties:
+                  id: {type: string}
+                  status: {type: string, enum: [PENDING, CAPTURED, FAILED]}
+                  currency: {type: string}
+

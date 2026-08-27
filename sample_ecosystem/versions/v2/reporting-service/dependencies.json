@@ -1,0 +1,2 @@
+{"depends_on":[{"service":"analytics-service","contracts":["profile_events payload"]},{"service":"payment-service","contracts":["/payments/{id}: status currency"]}]}
+

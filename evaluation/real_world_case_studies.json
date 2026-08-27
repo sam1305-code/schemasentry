@@ -1,0 +1,6 @@
+[
+  {"repository":"swagger-api/swagger-petstore","license":"Apache-2.0","comparison":"swagger-petstore-v3-1.0.7 → swagger-petstore-v3-1.0.9","spec":"src/main/resources/openapi.yaml","detected_changes":0,"interpretation":"No supported structural changes detected; tags differ but the compared public contract surface is stable.","ground_truth":"not asserted"},
+  {"repository":"swagger-api/swagger-petstore","license":"Apache-2.0","comparison":"swagger-petstore-v3-1.0.9 → swagger-petstore-v31-1.0.10 code-first example","spec":"OpenAPI 3.0 resource → OpenAPI 3.1 code-first resource","detected_changes":28,"breakdown":{"ENDPOINT_REMOVED":11,"HTTP_METHOD_REMOVED":2,"REQUEST_PROPERTY_ADDED":6,"RESPONSE_PROPERTY_ADDED":9},"interpretation":"Exploratory comparison exposes substantial surface differences.","ground_truth":"not asserted; these are different maintained example variants, not a guaranteed migration sequence"},
+  {"repository":"swagger-api/swagger-petstore","license":"Apache-2.0","comparison":"swagger-petstore-v3-1.0.7 → swagger-petstore-v31-1.0.10 code-first example","detected_changes":28,"interpretation":"Cross-version example confirms the engine handles a third-party spec and reports the same broad surface gap.","ground_truth":"not asserted"}
+]
+

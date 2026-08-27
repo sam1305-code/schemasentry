@@ -1,0 +1,1 @@
+{"depends_on":[{"service":"order-service","contracts":["orders customer_id total"]},{"service":"recommendation-service","contracts":["recommendation events customerId"]}]}
